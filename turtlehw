@@ -1,0 +1,12 @@
+import turtle
+turtle.Screen().bgcolor("blue")
+turtle.Screen().setup(1000,500)
+polygon=turtle.Turtle()
+
+num_of_sides=4
+length=100
+angle=360/num_of_sides
+for j in range(num_of_sides):
+    polygon.forward(length)
+    polygon.right(angle)
+turtle.done()    
